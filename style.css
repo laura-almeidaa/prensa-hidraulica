@@ -1,0 +1,37 @@
+body{
+    background-color:#1a1a1a;
+    color:white;
+    min-height:100vh;
+}
+
+.card{
+    background-color:#222;
+}
+
+#valor-pressao{
+    font-family:'Orbitron', sans-serif;
+    transition:all .5s ease;
+}
+
+.glow{
+    color:#00ff88;
+    text-shadow:
+        0 0 10px #00ff88,
+        0 0 20px #00ff88,
+        0 0 30px #00ff88;
+}
+
+.offline{
+    color:red;
+    text-shadow:
+        0 0 10px red,
+        0 0 20px red;
+}
+
+.progress-bar{
+    transition:all .6s ease;
+}
+
+#display{
+    transition:opacity .4s ease;
+}
